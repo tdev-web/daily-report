@@ -1,0 +1,88 @@
+@charset 'utf-8';
+
+body{
+  font-family: "Noto Sans JP", Helvetica, Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding: 20px;
+}
+
+/* form  */
+.form{
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 2px solid #000;
+}
+.form-list{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.form-title{
+  width: 30%;
+  font-weight: bold;
+  cursor: pointer;
+}
+.form-field{
+  width: 70%;
+}
+.form-button{
+  text-align: center;
+}
+
+/* input/textarea */
+.input-field{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #000;
+}
+
+/* button */
+.button{
+  transition: opacity 0.25s;
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border: 0;
+  color: #fff;
+  background: #333;
+  border-radius: 5px;
+}
+.button:hover{
+  opacity: 0.8;
+}
+
+/* history-link */
+.history-link{
+  margin-top: 20px;
+  text-align: right;
+}
+.history-link > a{
+  margin: 0 5px;
+  color: #333;
+}
+.table{
+  width: 100%;
+}
+.table-head{
+  background: #eee;
+}
+.table-head th{
+  width: 15%;
+  padding: 5px;
+  border: 1px solid #000;
+  text-align: center;
+}
+.table-head th:nth-child(4){
+  width: 55%;
+}
+.table-body td{
+  padding: 10px;
+  border: 1px solid #000;
+  text-align: left;
+}
